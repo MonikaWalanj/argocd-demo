@@ -1,7 +1,7 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: nginx-frontend
+  name: nginx-frontend-child
   namespace: argocd
 spec:
   project: frontend-team
